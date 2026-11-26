@@ -24,15 +24,15 @@
 使用 `skills` 安装器时需要 Node.js 22.20 或更新版本。下列命令将 Skill 安装到当前项目。
 
 ```bash
-npx skills add 781292368-pixel/quark-scenario-archive --skill quark-scenario-archive --agent codex --copy
+npx skills add v3hgod/quark-scenario-archive --skill quark-scenario-archive --agent codex --copy
 ```
 
-如需预览仓库中可安装的 Skill，运行 `npx skills add 781292368-pixel/quark-scenario-archive --list`。如需在各项目中共用，安装时加 `-g`。 [Skills 安装器文档](https://github.com/vercel-labs/skills)
+如需预览仓库中可安装的 Skill，运行 `npx skills add v3hgod/quark-scenario-archive --list`。如需在各项目中共用，安装时加 `-g`。 [Skills 安装器文档](https://github.com/vercel-labs/skills)
 
 ### 手动安装
 
 ```bash
-git clone https://github.com/781292368-pixel/quark-scenario-archive.git
+git clone https://github.com/v3hgod/quark-scenario-archive.git
 ```
 
 将 `quark-scenario-archive` 文件夹放到 `~/.agents/skills/`，或放到单个项目的 `.agents/skills/`。保留 `SKILL.md`、`references/` 和 `scripts/` 的相对位置。 [Codex Skill 安装位置](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
@@ -80,7 +80,7 @@ git clone https://github.com/781292368-pixel/quark-scenario-archive.git
 
 ## 反馈与参考
 
-可以在 [GitHub Issues](https://github.com/781292368-pixel/quark-scenario-archive/issues) 提交问题或改进建议。
+可以在 [GitHub Issues](https://github.com/v3hgod/quark-scenario-archive/issues) 提交问题或改进建议。
 
 - [Agentic Awesome Skills](https://github.com/sickn33/agentic-awesome-skills) · README 结构参考
 - [Skills 安装器](https://github.com/vercel-labs/skills)
